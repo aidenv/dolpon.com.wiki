@@ -1,4 +1,4 @@
-`server {
+server {
         listen 80;
         server_name www.dolpon.com;
        root /data/www/szifree/dolpon.com/web;
@@ -27,4 +27,3 @@
 
 
 }
-`
