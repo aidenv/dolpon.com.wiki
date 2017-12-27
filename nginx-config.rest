@@ -1,7 +1,7 @@
 server {
         listen 80;
         server_name www.dolpon.com;
-       root /data/www/szifree/dolpon.com/web;
+       root /data/www/szifree/dolpon.com/public;
        index index.php;
 
        error_log /data/www/logs/www-dolpon-com.error.log;
@@ -17,7 +17,7 @@ server {
         }
 
         location ~ ^/(.*)\.php(/|$) {
-                root /data/www/szifree/dolpon.com/web;
+                root /data/www/szifree/dolpon.com/public;
                 fastcgi_pass 127.0.0.1:9000;
                 fastcgi_split_path_info ^(.+\.php)(/.*)$;
                 include fastcgi_params;
